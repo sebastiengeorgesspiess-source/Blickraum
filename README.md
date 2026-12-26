@@ -1,6 +1,8 @@
 # Blickraum · Windows x64
 
-Windows x64 · 0.9.0 · .NET Desktop Runtime 10 x64 · [Feedback](https://github.com/sebastiengeorgesspiess-source/Blickraum/issues)
+[Download v0.9.0 · Windows x64 ZIP](https://github.com/sebastiengeorgesspiess-source/Blickraum/raw/refs/heads/main/Blickraum-0.9.0-win-x64.zip) · [Feedback](https://github.com/sebastiengeorgesspiess-source/Blickraum/issues)
+
+SHA-256 · `13DC067689745A4357134AAF7EF7F21B9DAAE2963779098BC9F1144F985CCC2A`
 
 **Unsigned preview / Unsignierte Testversion** · Independent project tested with XREAL One Pro. No affiliation with XREAL. This repository hosts downloads and instructions.
 
