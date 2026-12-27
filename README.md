@@ -1,4 +1,12 @@
-# Blickraum 0.15.1 · Windows x64
+# Blickraum · Windows x64
+
+**[Kostenlos im Microsoft Store installieren · Get it free from the Microsoft Store](https://apps.microsoft.com/detail/9P5LF8LTH8XP)**
+
+Mit dem Store entfällt das Entpacken der ZIP-Datei. Die folgenden Schritte zum Entpacken gelten nur für die portable Version.
+
+The Store installs Blickraum directly. The ZIP extraction steps below apply only to the portable version.
+
+## Portable ZIP · 0.15.1
 
 **[Portable ZIP herunterladen / Download portable ZIP](https://github.com/sebastiengeorgesspiess-source/Blickraum/releases/download/v0.15.1/Blickraum-0.15.1-Portable.zip)** · 90.5 MB · .NET included
 
@@ -6,7 +14,7 @@
 
 SHA-256 `aac4844969c30fe808c81cf120318f680273a549596c3b735fdcb45f6c0e4b87`
 
-**Unsignierte Vorschau / Unsigned preview** · Independent project tested with XREAL One Pro. No affiliation with XREAL. This repository hosts Windows downloads and instructions.
+**ZIP · Unsignierte Vorschau / Unsigned preview** · Independent project tested with XREAL One Pro. No affiliation with XREAL. This repository hosts Windows downloads and instructions.
 
 ## Deutsch
 
